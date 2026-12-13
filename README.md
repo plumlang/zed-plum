@@ -8,7 +8,8 @@ editor, for `.plum` files.
   keywords, functions and methods, trees, traits and kinds with their cases,
   types, parameters, fields, strings with `{interpolation}` and
   `{value:format}` (a nested `{width}` in a format is highlighted as code),
-  raw strings `r"..."` and `r"""..."""`, numbers, comments (`#`,
+  raw strings `r"..."` and `r"""..."""`, `step` after a range
+  (`99..=0 step -1`), `throw` used as a value, numbers, comments (`#`,
   `#[ ... ]#`, `##`).
 - **Outline** (the outline panel and `cmd-shift-o` / `ctrl-shift-o`):
   functions, trees, traits and kinds with their fields, methods and cases,

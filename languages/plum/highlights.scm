@@ -108,6 +108,9 @@
 (for_statement
   "in" @keyword.control)
 
+(range_expression
+  "step" @keyword.control)
+
 (seed_statement
   "as" @keyword)
 
