@@ -6,4 +6,7 @@
   (doc_comment)
 ] @comment.inclusive
 
-(string) @string
+[
+  (string)
+  (raw_string)
+] @string

@@ -7,7 +7,9 @@ editor, for `.plum` files.
   [Tree-sitter grammar](https://github.com/plumlang/tree-sitter-plum):
   keywords, functions and methods, trees, traits and kinds with their cases,
   types, parameters, fields, strings with `{interpolation}` and
-  `{value:format}`, numbers, comments (`#`, `#[ ... ]#`, `##`).
+  `{value:format}` (a nested `{width}` in a format is highlighted as code),
+  raw strings `r"..."` and `r"""..."""`, numbers, comments (`#`,
+  `#[ ... ]#`, `##`).
 - **Outline** (the outline panel and `cmd-shift-o` / `ctrl-shift-o`):
   functions, trees, traits and kinds with their fields, methods and cases,
   and top-level constants.

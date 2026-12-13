@@ -212,10 +212,14 @@
 
 (none) @constant.builtin
 
-(string) @string
+[
+  (string)
+  (raw_string)
+] @string
 
 (escape_sequence) @string.escape
 
+; The format text; a nested `{width}` in it is code, like an interpolation.
 (format_specifier) @string.special
 
 (interpolation
