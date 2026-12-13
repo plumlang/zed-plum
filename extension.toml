@@ -8,7 +8,7 @@ repository = "https://github.com/plumlang/zed-plum"
 
 [grammars.plum]
 repository = "https://github.com/plumlang/tree-sitter-plum"
-rev = "88e5aa95e469acfbe3314c1be61490fe8b7c0ae0"
+rev = "c244377efac67bdd5dcf83b7efc730a07d152c7c"
 
 [language_servers.plum-lsp]
 name = "Plumlang LSP"

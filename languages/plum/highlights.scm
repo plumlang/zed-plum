@@ -127,6 +127,15 @@
 (constant_declaration
   name: (identifier) @constant)
 
+; root (LOW, HIGH) = ...: each name is a constant
+(constant_declaration
+  name: (tuple_pattern
+    [
+      (identifier) @constant
+      (tuple_pattern
+        (identifier) @constant)
+    ]))
+
 (self) @variable.special
 
 (super) @variable.special
@@ -140,6 +149,10 @@
 
 (member_expression
   field: (identifier) @property)
+
+; pair.0: a tuple's item, by number
+(member_expression
+  field: (integer) @number)
 
 ((member_expression
   field: (identifier) @constant)
