@@ -1,6 +1,6 @@
 id = "plum"
 name = "Plumlang"
-version = "1.0.1"
+version = "1.0.2"
 schema_version = 1
 authors = ["Circuit-Overtime <ayushman.elixpo@gmail.com>"]
 description = "Plumlang support: syntax highlighting, outline, brackets, indentation and the plum language server."
@@ -8,7 +8,7 @@ repository = "https://github.com/plumlang/zed-plum"
 
 [grammars.plum]
 repository = "https://github.com/plumlang/tree-sitter-plum"
-rev = "c244377efac67bdd5dcf83b7efc730a07d152c7c"
+rev = "7a39b7124402d713caf78c2775b7476ffa834d57"
 
 [language_servers.plum-lsp]
 name = "Plumlang LSP"
