@@ -88,6 +88,7 @@
   "weak"
   "seed"
   "spawn"
+  "foreign"
 ] @keyword
 
 [
